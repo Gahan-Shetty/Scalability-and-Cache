@@ -1,0 +1,6 @@
+GET/products/{id} -- cache->Yes  TTL->about 30 mins 
+GET/users/{id}/profile -- cache->Yes  TTL->about 45 mins 
+POST/orders -- cache->No  TTL->No
+GET/users/me/notifications -- cache->Yes  TTL->about 5-10 seconds
+GET/leaderboard/top10 -- cache->Yes  TTL->about 5 seconds
+GET/stock/AAPL/price -- cache->Yes  TTL->about 2-3 seconds

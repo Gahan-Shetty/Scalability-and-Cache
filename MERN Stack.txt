@@ -1,0 +1,25 @@
+MERN Stack
+async this is asynchronous
+await is used to get the data
+
+pagination offset ,cursor
+filtering/sorting
+error handling
+status code
+
+Create an api which reads data from db. It should contain 10 to 20 details each page 5 details to be displayed
+
+follow 2 types of paginations
+1 Offset - page type *ex Google
+2 Cursors - scrolling type *ex Instagram
+--------------------------------------------------------------------------------------------------------
+Scalability and caching
+
+Vertical Scaling - In device scaling (Scale up)
+Horizontal Scaling - Add more machines that share the load(Scale out)
+
+Stateful/Stateless Systems :-
+
+Stateful - the server stores you're data but this breaks down during scalability
+Stateless - the server doesn't store the data but when scalability this is good since load-balancer will store the data and this will transfer the data to the server where the user is currently in
+
